@@ -1,0 +1,18 @@
+# Voice Assistant - Python Dependencies
+# Note: PyAudio removed due to Windows compilation issues
+
+# Core speech recognition and synthesis
+SpeechRecognition==3.11.0
+pyttsx3==2.90
+
+# NLP and Natural Language Processing
+nltk==3.8.1
+
+# Web and API requests
+requests==2.31.0
+
+# Wikipedia for knowledge base
+wikipedia==1.4.0
+
+# Environment variables management
+python-dotenv==1.0.0
